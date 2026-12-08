@@ -1,0 +1,6 @@
+.DS_Store
+local/
+output/
+.claude/settings.local.json
+.claude/skills/sprite-stacking
+CLAUDE.local.md
